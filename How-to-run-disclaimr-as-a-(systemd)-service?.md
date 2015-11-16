@@ -25,13 +25,17 @@ useradd disclaimr
 ```
 [Unit]
 Description=Disclaimer (disclaimr) Milter
+Before=postfix.target
 
 [Service]
 Type=notify
 User=disclaimr
-Group=disclaimr
+WorkingDirectory=/etc/disclaimr
 ExecStart=/usr/bin/python /etc/disclaimr/disclaimr.py
 Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
 ```
 Note that the script assumes you have disclaimr in **/etc/disclaimr** but feel free to change this to your needs.
 
