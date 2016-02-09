@@ -14,6 +14,4 @@ If you own multiple domains, for example **mydomain.com** and **mydomain.de**, y
 ```
 which will match all recipients at mydomain.com as well as mydomain.de (john@mydomain.com and doe@mydomain.de and so on...) and _not_ apply the rule.
 
-To get multiple recipient support working and get disclaimr to apply the rule if at least one recipient matches the pattern (e.g. a mail send to john@mydomain.com and foo@notmydomain.com) see bug #3 for the necessary changes.
-
 Cheers
